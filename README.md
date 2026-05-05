@@ -30,21 +30,21 @@ python 02_refinement.py
 python 03_vectorization.py
 ```
 
-## Result screenshots
+## Extraction output
 
 ![uav-building-footprint-extraction result screenshot](docs/results/result-screenshot.png)
 
 Initial mask, refined mask, and final polygon overlay for the UAV mosaic example.
 
 
-## What this demonstrates
+## Image-analysis workflow
 
 - A staged segmentation, refinement, and vectorization pipeline for building footprints.
 - Visual artifacts that expose mask cleanup and polygon extraction quality.
 - Geospatially motivated computer-vision work on UAV mosaic data.
 
 
-## Limitations and next steps
+## Data and validation notes
 
 - The example uses a compact bundled mosaic rather than a large benchmark split.
 - Polygon quality depends on segmentation thresholds and morphology parameters.
